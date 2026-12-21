@@ -64,19 +64,17 @@ Anyone who is interested is welcome to contribute. Please follow these rules:
 2. Do not add ads, personal contact details or private information.
 3. Do not add any links, for security reasons.
 4. Stay neutral. Do not mention a company or product unless it is necessary for the trip, such
-   as public transportation or the only bus between two cities. If you do mention one, add it
-   to the [Glossary](#glossary) with a brief description.
+   as public transportation or the only bus between two cities. If you do mention one, add a
+   `## Glossary` section at the end of that same Markdown file with a brief description:
+
+   ```markdown
+   ## Glossary
+
+   - **Company or product name**: what it is, in one sentence.
+   ```
+
 5. Write in proper English.
 6. Do not use swear words or inappropriate language.
 
 For now, I review the contributions myself. Once we have enough contributors, I hope a
 community can review the content together.
-
-## Glossary
-
-Companies and products mentioned in this project, in alphabetical order.
-
-| Name | Description |
-| --- | --- |
-| Dot | A personal AI agent. |
-| Muse | A personal AI agent. |
