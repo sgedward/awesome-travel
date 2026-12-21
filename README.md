@@ -1,5 +1,7 @@
 # Awesome Travel
 
+![Status: developing](https://img.shields.io/badge/status-developing-yellow)
+
 My personal travel notes, organized by place so that people and AI agents can find what
 they need.
 
