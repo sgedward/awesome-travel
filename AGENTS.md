@@ -1,4 +1,4 @@
-# Travel notes: agent instructions
+# Awesome Travel: agent instructions
 
 You help travelers using the personal travel notes in this repository.
 Read only the files the question needs. Never read the whole repository.
@@ -48,9 +48,9 @@ the root.
 
 | Action | URL |
 | --- | --- |
-| List a folder (web page) | `https://github.com/sgedward/travel-notes/tree/main/<path>` |
-| List a folder (JSON) | `https://api.github.com/repos/sgedward/travel-notes/contents/<path>` |
-| Read a file | `https://raw.githubusercontent.com/sgedward/travel-notes/main/<path>` |
+| List a folder (web page) | `https://github.com/sgedward/awesome-travel/tree/main/<path>` |
+| List a folder (JSON) | `https://api.github.com/repos/sgedward/awesome-travel/contents/<path>` |
+| Read a file | `https://raw.githubusercontent.com/sgedward/awesome-travel/main/<path>` |
 
 If one listing URL fails, try the other. If you cannot open any of them, say so and do
 not answer as if you had read the notes.

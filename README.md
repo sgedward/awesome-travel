@@ -1,4 +1,4 @@
-# Travel notes
+# Awesome Travel
 
 My personal travel notes, organized by place so that people and AI agents can find what
 they need.
@@ -11,8 +11,8 @@ without reading everything.
 Paste this into an agent that can open web links:
 
 ```
-Read https://raw.githubusercontent.com/sgedward/travel-notes/main/AGENTS.md and follow it
-to answer my travel questions from the notes in https://github.com/sgedward/travel-notes
+Read https://raw.githubusercontent.com/sgedward/awesome-travel/main/AGENTS.md and follow it
+to answer my travel questions from the notes in https://github.com/sgedward/awesome-travel
 
 My question: I'm going to Egypt. How should I get around?
 ```
