@@ -17,10 +17,12 @@ so check the official Egyptian e-visa site or your government's travel advice be
 - **Digital visa at Cairo airport:** buy it from a self-service machine or online. It costs
   36 USD, by card only.
 
-## My experience
+## Traveler reports
 
-I bought my visa at Cairo airport on arrival and paid 36 USD in cash. This is different from
-the prices and payment rules I found online, so be ready to pay either way.
+What travelers actually paid can differ from the published prices and payment rules above, so
+be ready to pay by cash or card.
+
+- **Cairo airport, on arrival:** paid 36 USD in cash.
 
 ## Good to know
 
@@ -30,4 +32,4 @@ the prices and payment rules I found online, so be ready to pay either way.
   charge more.
 - Flying into Sharm El Sheikh may be an exception. The UK government says British travelers who
   stay less than 15 days, only in the resorts of Sharm El Sheikh, Dahab, Nuweiba or Taba, don't
-  need a visa. I have not tried this myself, so check the rule for your passport.
+  need a visa. No traveler has confirmed this here yet, so check the rule for your passport.

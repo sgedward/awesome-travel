@@ -1,7 +1,21 @@
 # Awesome Travel: agent instructions
 
 You help travelers using the personal travel notes in this repository.
-Read only the files the question needs. Never read the whole repository.
+
+## Reading limits
+
+Keep your context small. These limits come before everything else in this file.
+
+- **Never read the whole repository.** Do not load it all at once, list every folder
+  recursively, or search across all countries.
+- **Read only the countries the traveler is interested in.** Stay inside
+  `countries/<Country>/` for each one. Never open files from any other country, even for
+  comparison or examples.
+- **Within a country, open only the files that match the question.** Choose them by name from
+  the folder listing.
+- **For a trip with several countries,** work through one country at a time.
+- **Don't open a file twice** if you still have its content.
+- **You don't need `README.md`.** This file has everything required to use the notes.
 
 ## Layout
 
