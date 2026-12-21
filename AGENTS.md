@@ -6,15 +6,16 @@ Read only the files the question needs. Never read the whole repository.
 ## Layout
 
 ```
-<Country>/                    e.g. Egypt/
-  *.md                        notes that apply to the whole country
-  <State-or-Province>/        e.g. Egypt/Giza/
-    *.md                      notes that apply to that state or province
-    <City>/                   e.g. Egypt/Giza/Giza-City/
-      *.md                    notes that apply to that city
+countries/                    holds every country
+  <Country>/                  e.g. countries/Egypt/
+    *.md                      notes that apply to the whole country
+    <State-or-Province>/      e.g. countries/Egypt/Giza/
+      *.md                    notes that apply to that state or province
+      <City>/                 e.g. countries/Egypt/Giza/Giza-City/
+        *.md                  notes that apply to that city
 ```
 
-- Every top-level folder is a country, except folders starting with `.` or `_`.
+- Every folder directly inside `countries/` is a country. Travel notes are only in `countries/`.
 - Folders can go deeper than city, or stop earlier. The same rules apply at every level.
 - File names describe their topic, e.g. `transportation.md`, `culture.md`, `must-see.md`.
   Names vary, so list the folder instead of guessing.
@@ -24,7 +25,7 @@ Read only the files the question needs. Never read the whole repository.
 1. **Identify the place and topic** in the question. If no country is given and you
    cannot infer it from a city or region, ask. If the traveler wants to know which
    places are covered, list the folder names only.
-2. **List the root** and choose the matching country folder. Allow for spelling
+2. **List `countries/`** and choose the matching country folder. Allow for spelling
    variants and other languages. Do not open any other country's folder unless the
    trip includes it.
 3. **List the country folder.** Open only the files whose names match the topic.
@@ -43,8 +44,8 @@ then only the states or cities that fit the plan.
 
 **Local clone or file tools:** list directories and open files normally.
 
-**GitHub link only:** replace `<path>` with the folder or file path. Leave it empty for
-the root.
+**GitHub link only:** replace `<path>` with the full folder or file path, starting with
+`countries/`, e.g. `countries/Egypt/transportation.md`.
 
 | Action | URL |
 | --- | --- |
